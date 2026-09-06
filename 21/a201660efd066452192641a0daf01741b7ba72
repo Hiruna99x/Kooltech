@@ -1,0 +1,37 @@
+app/page.module.css
+  s_6e365262f7ec4c::t_c1177b4f154e1b 707,711-714
+  s_6e365262f7ec4c::t_9ebf446f36bb0d 397-424,426-427,429-434,436-444,446-447,451-452,715-716
+  s_6e365262f7ec4c::t_a5d648dc0c42a6 428,435,445
+  s_6e365262f7ec4c::t_09e9e99a9b9a5a 524-609
+app/products/page.tsx
+  s_6e365262f7ec4c::t_ad11199e1b4915 48-57,70-78
+data/products.ts
+  s_6e365262f7ec4c::t_1afc125d41a343 88-93
+app/page.tsx
+  s_6e365262f7ec4c::t_ed9d003e381451 40-48
+  s_6e365262f7ec4c::t_e0053a00cb288a 182-198
+  s_6e365262f7ec4c::t_2aaa52a01d16f5 172,174
+  s_6e365262f7ec4c::t_bbc6746bcbd38d 32-37,49-62,179-180
+  s_6e365262f7ec4c::t_aba248e58e9107 103
+  s_6e365262f7ec4c::t_b4dc66c0327509 171,173,175-176
+  s_6e365262f7ec4c::t_af84c9a4eac897 181
+  s_6e365262f7ec4c::t_e6fab580c261de 111,118
+components/ProductCard.tsx
+  s_6e365262f7ec4c::t_d46e1524fe5102 12-20,22-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "21a201660efd066452192641a0daf01741b7ba72",
+  "prompts": {},
+  "sessions": {
+    "s_6e365262f7ec4c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e634a8b2-c799-46a2-ab70-4aa34cc50746",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Hiruna Lalanga <IT21049590@my.sliit.lk>"
+    }
+  }
+}
