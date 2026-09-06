@@ -86,6 +86,12 @@ export const products: Product[] = [
     category: 'Oil'
   },
   {
+    id: 'p18',
+    name: 'PAG Refrigeration Oil',
+    image: '/images/products/oil/pag.jpg',
+    category: 'Oil'
+  },
+  {
     id: 'p12',
     name: 'AC Fan Motor',
     image: '/images/products/motors/img_0281.png',

@@ -45,7 +45,16 @@ function ProductsPageContent() {
   const tabs = [ALL, ...CATEGORIES]
 
   return (
-    <div className="section py-10">
+    <div className="section py-12">
+      <div className="mb-8">
+        <h1 className="section-title">
+          Our <span className="text-kool-accent">Products</span>
+        </h1>
+        <p className="section-subtitle mt-3">
+          Browse our range of compressors, refrigerant gases, oils and motors.
+        </p>
+      </div>
+
       <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-8">
         {tabs.map(tab => (
           <button
@@ -58,11 +67,15 @@ function ProductsPageContent() {
         ))}
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        {filtered.map(p => (
-          <ProductCard key={p.id} product={p} />
-        ))}
-      </div>
+      {filtered.length === 0 ? (
+        <p className="text-kool-mut py-16 text-center">No products in this category yet.</p>
+      ) : (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {filtered.map(p => (
+            <ProductCard key={p.id} product={p} />
+          ))}
+        </div>
+      )}
     </div>
   )
 }

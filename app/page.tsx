@@ -29,11 +29,36 @@ const categoryDetails: Record<string, { icon: string; description: string }> = {
 const brands = [
   { name: "Daikin", logo: "/images/brands/daikin.png" },
   { name: "Huayi", logo: "/images/brands/huayi.png" },
-  { name: "Carrier", logo: "/images/brands/carrier.png" },
-  { name: "Hitachi", logo: "/images/brands/hitachi.png" },
-  { name: "LG", logo: "/images/brands/lg.png" },
-  { name: "Honeywell", logo: "/images/brands/honeywell.png" },
+  { name: "Embraco", logo: "/images/brands/embraco.png" },
+  { name: "Cubigel", logo: "/images/brands/cubigel.png" },
+  { name: "Lubrizol", logo: "/images/brands/lubrizol.png" },
+  { name: "Primalec", logo: "/images/brands/primalec.png" },
+  { name: "Sanmu", logo: "/images/brands/sanmu.png" },
+  { name: "Value", logo: "/images/brands/value.png" },
 ];
+
+const authorizedDistribution = [
+  { brand: "Lubrizol", detail: "Emkarate RL Lubricants" },
+  { brand: "Primalec", detail: "PAG Lubricants" },
+  { brand: "Genesson", detail: "Refrigerants" },
+  { brand: "Embraco", detail: "Refrigeration Compressors" },
+  { brand: "Huayi & Cubigel", detail: "Refrigeration Compressors" },
+  { brand: "Donper", detail: "Refrigeration Compressors" },
+];
+
+function BrandLogo({ brand }: { brand: { name: string; logo: string } }) {
+  return (
+    <div className={styles.brandCard}>
+      <Image
+        src={brand.logo}
+        alt={`${brand.name} logo`}
+        width={150}
+        height={70}
+        className={styles.brandLogo}
+      />
+    </div>
+  );
+}
 
 export default function HomePage() {
   return (
@@ -75,7 +100,7 @@ export default function HomePage() {
             <div className={styles.productShowcase}>
               <div className={styles.slideProduct}>
                 <Image
-                  src="/images/compressor.png"
+                  src="/images/slidesShow/compressor.png"
                   alt="Compressor"
                   fill
                   priority
@@ -83,14 +108,14 @@ export default function HomePage() {
                 />
 
                 <Image
-                  src="/images/oil.png"
+                  src="/images/slidesShow/r410a.jpg"
                   alt="Refrigeration Oil"
                   fill
                   className={`${styles.productImage} ${styles.slideTwo}`}
                 />
 
                 <Image
-                  src="/images/fan.png"
+                  src="/images/slidesShow/pag.jpg"
                   alt="Fan Motor"
                   fill
                   className={`${styles.productImage} ${styles.slideThree}`}
@@ -143,23 +168,34 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <div className={styles.brandGrid}>
-            {brands.map((brand) => (
-              <div key={brand.name} className={styles.brandCard}>
-                <Image
-                  src={brand.logo}
-                  alt={`${brand.name} logo`}
-                  width={150}
-                  height={70}
-                  className={styles.brandLogo}
-                />
-              </div>
-            ))}
+          <div className={styles.brandMarquee}>
+            <div className={styles.brandTrack}>
+              {[...brands, ...brands].map((brand, i) => (
+                <BrandLogo key={`${brand.name}-${i}`} brand={brand} />
+              ))}
+            </div>
           </div>
           <p className={styles.brandSubtitle}>
-    Partnering with the world's most trusted brands to deliver quality,
-    reliability, and performance — all under one roof.
-  </p>
+            Partnering with the world's most trusted brands to deliver quality,
+            reliability, and performance — all under one roof.
+          </p>
+
+          <div className={styles.distributorBlock}>
+            <h3 className={styles.distributorTitle}>
+              Authorized <span className={styles.blueText}>Distributor</span> for
+            </h3>
+
+            <div className={styles.distributorGrid}>
+              {authorizedDistribution.map((item) => (
+                <div key={item.brand} className={styles.distributorItem}>
+                  <span className={styles.distributorCheck}>✓</span>
+                  <span>
+                    <strong>{item.brand}</strong> {item.detail}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
     </div>
