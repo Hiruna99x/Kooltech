@@ -13,8 +13,8 @@ export default function Footer() {
             {/* Company Info */}
             <div>
               <div className="footer-logo">
-                <span className="footer-logo-white">Kool</span>
-                <span className="footer-logo-blue">Tech</span>
+                <span className="footer-logo-white">Enhance</span>
+                <span className="footer-logo-blue">&nbsp;Technologies</span>
               </div>
 
               <p className="footer-description">
@@ -56,18 +56,18 @@ export default function Footer() {
                   <p className="footer-label">Address</p>
 
                   <a
-                    href="https://www.google.com/maps/search/?api=1&query=Kooltech+Electricals,+18B+Cross+St,+Kandy+20000"
+                    href="https://maps.app.goo.gl/JYzpkKkv7LKLW5qw6"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Kooltech Electricals, 18B Cross St, Kandy 20000
+                    No 255, Polgahamula Junction, Colombo Road, 20400
                   </a>
                 </div>
 
                 <div>
                   <p className="footer-label">Phone</p>
 
-                  <a href="tel:0812228666">0812 228 666</a>
+                  <a href="tel:0812066665">0812 066 665</a>
                 </div>
               </div>
             </div>
@@ -77,7 +77,7 @@ export default function Footer() {
         <div className="footer-bottom">
           <div className="section footer-bottom-inner">
             <p>
-              © {new Date().getFullYear()} KoolTech. All Rights Reserved.
+              © {new Date().getFullYear()} Enhance Technologies. All Rights Reserved.
             </p>
 
             <p>Premium HVAC & Refrigeration Components</p>

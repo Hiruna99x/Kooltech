@@ -8,17 +8,21 @@ const categoryDetails: Record<string, { icon: string; description: string }> = {
     icon: "⚙️",
     description: "Reliable compressors for AC and refrigeration applications.",
   },
-  "AC Gas": {
+  Refrigerant: {
     icon: "🧊",
     description: "Quality refrigerant gases for cooling and HVAC systems.",
   },
-  Oil: {
+  Lubricants: {
     icon: "🛢️",
-    description: "Premium refrigeration oils for smooth compressor performance.",
+    description: "Premium refrigeration Lubricants for smooth compressor performance.",
   },
-  Motors: {
+  "Fan Motors": {
     icon: "🌀",
     description: "Durable replacement motors for AC and appliance repairs.",
+  },
+  Thermostats: {
+    icon: "🌡️",
+    description: "Precise temperature control for refrigeration and cooling systems.",
   },
   "Other Products": {
     icon: "🔧",
@@ -133,33 +137,6 @@ export default function HomePage() {
       </section>
 
       <section className="section">
-        <div className={styles.sectionHeader}>
-          <h2 className="section-title">
-            Product <span className={styles.blueText}>Categories</span>
-          </h2>
-
-          <p className="section-subtitle">
-            Everything you need for HVAC servicing and repairs.
-          </p>
-        </div>
-
-        <div className={styles.categoryGrid}>
-          {CATEGORIES.map((category) => (
-            <div key={category} className={styles.categoryCard}>
-              <div className={styles.categoryIcon}>
-                {categoryDetails[category]?.icon ?? "🔧"}
-              </div>
-
-              <h3>{category}</h3>
-              <p>{categoryDetails[category]?.description}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <div className={styles.sectionDivider}></div>
-
-      <section className="section">
         <div className={styles.brandVessel}>
           <div className={styles.sectionHeader}>
 
@@ -196,6 +173,33 @@ export default function HomePage() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
+
+      <div className={styles.sectionDivider}></div>
+
+      <section className="section">
+        <div className={styles.sectionHeader}>
+          <h2 className="section-title">
+            Product <span className={styles.blueText}>Categories</span>
+          </h2>
+
+          <p className="section-subtitle">
+            Everything you need for HVAC servicing and repairs.
+          </p>
+        </div>
+
+        <div className={styles.categoryGrid}>
+          {CATEGORIES.map((category) => (
+            <div key={category} className={styles.categoryCard}>
+              <div className={styles.categoryIcon}>
+                {categoryDetails[category]?.icon ?? "🔧"}
+              </div>
+
+              <h3>{category}</h3>
+              <p>{categoryDetails[category]?.description}</p>
+            </div>
+          ))}
         </div>
       </section>
     </div>

@@ -1,6 +1,6 @@
-# KoolTech — Portfolio UI (Next.js + Tailwind CSS)
+# Enhance Technologies — Portfolio UI (Next.js + Tailwind CSS)
 
-A modern, dark-themed, responsive portfolio website for KoolTech (HVAC & Appliance Spare Parts). Built with Next.js App Router and Tailwind CSS. Frontend only, no backend.
+A modern, dark-themed, responsive portfolio website for Enhance Technologies (HVAC & Appliance Spare Parts). Built with Next.js App Router and Tailwind CSS. Frontend only, no backend.
 
 ## Getting Started
 
@@ -23,7 +23,7 @@ npm run dev
 - No sidebar; top navigation on all pages
 - Consistent header and footer
 - Home: Hero carousel, short About section, Categories preview, Brands grid, CTAs
-- Products: Filter tabs (All, Compressor, AC Gas, Oil, Motors, Other Products) and product grid cards (image + name)
+- Products: Filter tabs (All, Compressor, Refrigerant, Lubricants, Fan Motors, Thermostats) and product grid cards (image + name)
 - About and Contact pages
 - Mobile-first and fully responsive
 - Smooth transitions and subtle animations

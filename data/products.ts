@@ -2,9 +2,10 @@ import type { Product } from '@/components/ProductCard'
 
 export const CATEGORIES = [
   'Compressor',
-  'AC Gas',
-  'Oil',
-  'Motors',
+  'Refrigerant',
+  'Lubricants',
+  'Fan Motors',
+  'Thermostats',
   // 'Other Products',
 ] as const
 
@@ -12,9 +13,10 @@ export type Category = typeof CATEGORIES[number]
 
 export const CATEGORY_SLUGS: Record<Category, string> = {
   'Compressor': 'compressor',
-  'AC Gas': 'ac-gas',
-  'Oil': 'oil',
-  'Motors': 'motors',
+  'Refrigerant': 'refrigerant',
+  'Lubricants': 'lubricants',
+  'Fan Motors': 'fan-motors',
+  'Thermostats': 'thermostats',
   // 'Other Products': 'other-products',
 }
 
@@ -27,19 +29,19 @@ export const products: Product[] = [
   // },
   {
     id: 'p2',
-    name: 'R-410A Refrigerant Cylinder',
+    name: 'Refrigerant R-410A',
     image: '/images/products/ac-gas/r410a.jpg',
-    category: 'AC Gas'
+    category: 'Refrigerant'
   },
   {
     id: 'p3',
-    name: 'Synthetic AC Compressor Oil',
+    name: 'Refrigeration Lubricants',
     image: '/images/products/oil/img_0305.png',
-    category: 'Oil'
+    category: 'Lubricants'
   },
   {
     id: 'p4',
-    name: 'Scroll Compressor 2.5 Ton',
+    name: 'Huayi R-600a Compressor',
     image: '/images/products/compressor/img_0230.png',
     category: 'Compressor'
   },
@@ -57,9 +59,9 @@ export const products: Product[] = [
   // },
   {
     id: 'p7',
-    name: 'Washing Machine Motor',
+    name: 'Refrigerator Fan Motors',
     image: '/images/products/motors/img_0279.png',
-    category: 'Motors'
+    category: 'Fan Motors'
   },
   // {
   //   id: 'p8',
@@ -75,56 +77,56 @@ export const products: Product[] = [
   // },
   {
     id: 'p10',
-    name: 'Hermetic Compressor 1.5 HP',
+    name: 'Huayi R-134a Compressor',
     image: '/images/products/compressor/img_0269.png',
     category: 'Compressor'
   },
   {
     id: 'p11',
-    name: 'Refrigeration Compressor Oil',
+    name: 'Emkarate Lubricants',
     image: '/images/products/oil/img_0311.png',
-    category: 'Oil'
+    category: 'Lubricants'
   },
   {
     id: 'p18',
-    name: 'PAG Refrigeration Oil',
+    name: 'PAG Mobile AC Lubricants',
     image: '/images/products/oil/pag.jpg',
-    category: 'Oil'
+    category: 'Lubricants'
   },
   {
     id: 'p12',
-    name: 'AC Fan Motor',
+    name: 'Refrigerator Fan Motors',
     image: '/images/products/motors/img_0281.png',
-    category: 'Motors'
+    category: 'Fan Motors'
   },
   {
     id: 'p13',
-    name: 'Blower Motor',
+    name: 'Refrigerator Fan Motors',
     image: '/images/products/motors/img_0288.png',
-    category: 'Motors'
+    category: 'Fan Motors'
   },
   {
     id: 'p14',
-    name: 'R-134a Refrigerant Cylinder',
+    name: 'Refrigerant R-134a',
     image: '/images/products/ac-gas/r134.jpg',
-    category: 'AC Gas'
+    category: 'Refrigerant'
   },
   {
     id: 'p15',
-    name: 'R-22 Refrigerant Cylinder',
+    name: 'Refrigerant R-22 ',
     image: '/images/products/ac-gas/r22.jpg',
-    category: 'AC Gas'
+    category: 'Refrigerant'
   },
   {
     id: 'p16',
-    name: 'R-32 Refrigerant Cylinder',
+    name: 'Refrigerant R-32',
     image: '/images/products/ac-gas/r32a.jpg',
-    category: 'AC Gas'
+    category: 'Refrigerant'
   },
   {
     id: 'p17',
-    name: 'R-600a Refrigerant Cylinder',
+    name: 'Refrigerant R-600a',
     image: '/images/products/ac-gas/r600.jpg',
-    category: 'AC Gas'
+    category: 'Refrigerant'
   },
 ]
