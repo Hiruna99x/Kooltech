@@ -120,9 +120,16 @@ export default function HomePage() {
 
                 <Image
                   src="/images/slidesShow/pag.jpg"
-                  alt="Fan Motor"
+                  alt="PAG Lubricant"
                   fill
                   className={`${styles.productImage} ${styles.slideThree}`}
+                />
+
+                <Image
+                  src="/images/slidesShow/cubigel-page.jpg"
+                  alt="Cubigel Compressor"
+                  fill
+                  className={`${styles.productImage} ${styles.slideFour}`}
                 />
               </div>
 
@@ -130,6 +137,7 @@ export default function HomePage() {
                 <span className={styles.dotOne}></span>
                 <span className={styles.dotTwo}></span>
                 <span className={styles.dotThree}></span>
+                <span className={styles.dotFour}></span>
               </div>
             </div>
           </div>

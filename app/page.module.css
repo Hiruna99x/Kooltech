@@ -163,7 +163,7 @@
   filter:
     drop-shadow(0 52px 34px rgba(0, 0, 0, 0.62))
     drop-shadow(0 0 34px rgba(56, 189, 248, 0.22));
-  animation: slideShow 9s infinite;
+  animation: slideShow 12s infinite;
   will-change: transform, opacity, filter;
 }
 
@@ -179,6 +179,10 @@
   animation-delay: 6s;
 }
 
+.slideFour {
+  animation-delay: 9s;
+}
+
 @keyframes slideShow {
   0% {
     opacity: 0;
@@ -186,19 +190,19 @@
     filter: blur(8px);
   }
 
-  8% {
+  6% {
     opacity: 1;
     transform: translateX(0) translateY(0) scale(1) rotate(0deg);
     filter: blur(0);
   }
 
-  28% {
+  21% {
     opacity: 1;
     transform: translateX(0) translateY(-6px) scale(1.02) rotate(0deg);
     filter: blur(0);
   }
 
-  36% {
+  27% {
     opacity: 0;
     transform: translateX(-45px) translateY(-20px) scale(0.96) rotate(-2deg);
     filter: blur(5px);
@@ -231,29 +235,34 @@
 }
 
 .dotOne {
-  animation: dotActive 9s infinite;
+  animation: dotActive 12s infinite;
   animation-delay: 0s;
 }
 
 .dotTwo {
-  animation: dotActive 9s infinite;
+  animation: dotActive 12s infinite;
   animation-delay: 3s;
 }
 
 .dotThree {
-  animation: dotActive 9s infinite;
+  animation: dotActive 12s infinite;
   animation-delay: 6s;
+}
+
+.dotFour {
+  animation: dotActive 12s infinite;
+  animation-delay: 9s;
 }
 
 @keyframes dotActive {
   0%,
-  30% {
+  22% {
     background: linear-gradient(135deg, #38bdf8, #2563eb);
     box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
     width: 32px;
   }
 
-  31%,
+  23%,
   100% {
     background: rgba(148, 163, 184, 0.3);
     box-shadow: none;
