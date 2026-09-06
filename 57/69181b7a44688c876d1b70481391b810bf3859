@@ -1,0 +1,22 @@
+app/page.module.css
+  s_6e365262f7ec4c::t_9d2cf0fe70929c 166,182-185,193,199,205
+  s_6e365262f7ec4c::t_97cae691d5e8a0 238,243,248,252-256,259,265
+app/page.tsx
+  s_6e365262f7ec4c::t_9bace76fcc1d94 123,127-133,140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5769181b7a44688c876d1b70481391b810bf3859",
+  "prompts": {},
+  "sessions": {
+    "s_6e365262f7ec4c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e634a8b2-c799-46a2-ab70-4aa34cc50746",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Hiruna Lalanga <IT21049590@my.sliit.lk>"
+    }
+  }
+}
