@@ -131,6 +131,20 @@ export default function HomePage() {
                   fill
                   className={`${styles.productImage} ${styles.slideFour}`}
                 />
+
+                <Image
+                  src="/images/slidesShow/cubigel-mxh210na.jpg"
+                  alt="Cubigel MXH210NA R404A Compressor"
+                  fill
+                  className={`${styles.productImage} ${styles.slideFive}`}
+                />
+
+                <Image
+                  src="/images/slidesShow/value-vacuum-pump.jpg"
+                  alt="Value R32 Vacuum Pump"
+                  fill
+                  className={`${styles.productImage} ${styles.slideSix}`}
+                />
               </div>
 
               <div className={styles.slideDots}>
@@ -138,6 +152,8 @@ export default function HomePage() {
                 <span className={styles.dotTwo}></span>
                 <span className={styles.dotThree}></span>
                 <span className={styles.dotFour}></span>
+                <span className={styles.dotFive}></span>
+                <span className={styles.dotSix}></span>
               </div>
             </div>
           </div>

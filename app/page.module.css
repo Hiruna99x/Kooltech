@@ -50,7 +50,7 @@
   position: relative;
   z-index: 4;
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(420px, 0.55fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(520px, 0.85fr);
   gap: 40px;
   padding-top: 35px;
   align-items: center;
@@ -107,7 +107,7 @@
 .productShowcase {
   position: relative;
   width: 100%;
-  height: 390px;
+  height: 540px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -116,8 +116,8 @@
 .productShowcase::before {
   content: "";
   position: absolute;
-  width: 620px;
-  height: 620px;
+  width: 780px;
+  height: 780px;
   border-radius: 50%;
   background: radial-gradient(
     circle,
@@ -132,9 +132,9 @@
 .productShowcase::after {
   content: "";
   position: absolute;
-  width: 420px;
-  height: 70px;
-  bottom: 70px;
+  width: 540px;
+  height: 80px;
+  bottom: 55px;
   left: 50%;
   transform: translateX(-50%);
   border-radius: 50%;
@@ -150,8 +150,8 @@
 
 .slideProduct {
   position: relative;
-  width: 470px;
-  height: 360px;
+  width: 650px;
+  height: 500px;
   z-index: 4;
   animation: slowFloat 6s ease-in-out infinite;
 }
@@ -163,7 +163,7 @@
   filter:
     drop-shadow(0 52px 34px rgba(0, 0, 0, 0.62))
     drop-shadow(0 0 34px rgba(56, 189, 248, 0.22));
-  animation: slideShow 12s infinite;
+  animation: slideShow 18s infinite;
   will-change: transform, opacity, filter;
 }
 
@@ -190,19 +190,19 @@
     filter: blur(8px);
   }
 
-  6% {
+  4% {
     opacity: 1;
     transform: translateX(0) translateY(0) scale(1) rotate(0deg);
     filter: blur(0);
   }
 
-  21% {
+  14% {
     opacity: 1;
     transform: translateX(0) translateY(-6px) scale(1.02) rotate(0deg);
     filter: blur(0);
   }
 
-  27% {
+  18% {
     opacity: 0;
     transform: translateX(-45px) translateY(-20px) scale(0.96) rotate(-2deg);
     filter: blur(5px);
@@ -235,34 +235,34 @@
 }
 
 .dotOne {
-  animation: dotActive 12s infinite;
+  animation: dotActive 18s infinite;
   animation-delay: 0s;
 }
 
 .dotTwo {
-  animation: dotActive 12s infinite;
+  animation: dotActive 18s infinite;
   animation-delay: 3s;
 }
 
 .dotThree {
-  animation: dotActive 12s infinite;
+  animation: dotActive 18s infinite;
   animation-delay: 6s;
 }
 
 .dotFour {
-  animation: dotActive 12s infinite;
+  animation: dotActive 18s infinite;
   animation-delay: 9s;
 }
 
 @keyframes dotActive {
   0%,
-  22% {
+  14.7% {
     background: linear-gradient(135deg, #38bdf8, #2563eb);
     box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
     width: 32px;
   }
 
-  23%,
+  15.3%,
   100% {
     background: rgba(148, 163, 184, 0.3);
     box-shadow: none;
@@ -664,13 +664,13 @@
   }
 
   .productShowcase {
-    height: 460px;
-    max-width: 650px;
+    height: 560px;
+    max-width: 760px;
   }
 
   .slideProduct {
-    width: 480px;
-    height: 380px;
+    width: 640px;
+    height: 500px;
   }
 
   .categoryGrid {
@@ -689,7 +689,7 @@
   }
 
   .productShowcase {
-    height: 410px;
+    height: 450px;
     margin-top: 30px;
   }
 
@@ -705,8 +705,8 @@
   }
 
   .slideProduct {
-    width: 340px;
-    height: 300px;
+    width: 380px;
+    height: 340px;
   }
 
   .slideDots {
@@ -754,4 +754,21 @@
   box-shadow:
     0 0 15px rgba(56, 189, 248, 0.25),
     0 0 30px rgba(56, 189, 248, 0.15);
+}
+.slideFive {
+  animation-delay: 12s;
+}
+
+.dotFive {
+  animation: dotActive 18s infinite;
+  animation-delay: 12s;
+}
+
+.slideSix {
+  animation-delay: 15s;
+}
+
+.dotSix {
+  animation: dotActive 18s infinite;
+  animation-delay: 15s;
 }
